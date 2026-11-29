@@ -261,7 +261,7 @@ async function calculateProbability(value) {
 
     const levelConstant = myLevel * 12 + 24;
 
-    let equipment2Value = (parseFloat(document.getElementById("equipment2").value) || 0) + (parseFloat(document.getElementById("engraving").value) || 0);
+    let equipment2Value = parseFloat(document.getElementById("equipment2").value) || 0; // 속성 데미지 증가율: 장비+각인 합
     if (!isNaN(equipment2Value)) {
       let adjustedEquipment2Value = Math.ceil((equipment2Value / 100) * 10000) / 10000;
       let increaseValue = skillCoefficient * adjustedEquipment2Value;
