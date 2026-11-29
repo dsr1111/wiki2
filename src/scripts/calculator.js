@@ -45,13 +45,17 @@ async function calculateStrengthResult(value) {
   const specialization = getInputValue("specialization");
   const equipment = getInputValue("equipment1");
 
+  // 특화는 기본 힘에 더해지고, %로 오르는 값(포텐셜·교정·전생)은 (기본 힘 + 특화) 기준으로 각각 올림
+  // 전생은 기본 힘의 1.2배가 아니라 +20% 를 따로 더함 (능력치 상세정보의 '전생 +20%')
+  const statBase = basePower + specialization;
+  const rebirthRate = !isManualMode && context.isRebirth?.() ? 0.2 : 0;
   const totalStrength =
-    basePower +
-    Math.ceil(basePower * potential) +
-    Math.ceil(basePower * correction) +
+    statBase +
+    Math.ceil(statBase * potential) +
+    Math.ceil(statBase * correction) +
+    Math.ceil(statBase * rebirthRate) +
     synergy +
     buff +
-    specialization +
     equipment;
 
   if (context.isCurrent()) {
@@ -455,8 +459,8 @@ function populateSkills() {
   $('character-meta').replaceChildren(icon(d.type, d.type), document.createTextNode(`Lv.${d.stats.level}`));
   $('힘-cell').textContent = format(d.stats.STR);
   // 힘 값에 붙는 설명(계산식)이 있으면 '힘 값' 아래 줄에 작게 표시하고, 앞 글자를 '기본 힘' → '힘' 으로
-  $('힘-cell').previousSibling.textContent = d.strNote ? t('힘 ', 'STR ') : t('기본 힘 ', 'Base STR ');
-  if (d.strNote) { const note = document.createElement('small'); note.textContent = `(${t(d.strNote, d.strNote.replace('기본 힘', 'Base STR'))})`; note.style.cssText = 'display:block;font-weight:normal;white-space:nowrap'; $('힘-cell').append(note); }
+  $('힘-cell').previousSibling.textContent = t('기본 힘 ', 'Base STR ');
+  if (d.rebirth) { const note = document.createElement('small'); note.textContent = t('(전생 +20%는 최종 힘에 따로 더함)', '(+20% Reincarnation added to final STR)'); note.style.cssText = 'display:block;font-weight:normal;white-space:nowrap'; $('힘-cell').append(note); }
   portrait('character-image-cell', $('character-select').value);
   options('skill-select', (d.skills || []).map((skill, i) => [`skill${i+1}`, `${i+1}. ${tr(skill.name)}`]));
   populateSkillLevels('1레벨'); populateElements();
@@ -490,7 +494,7 @@ function showMob() {
   portrait('mob-image-cell', mob[9] || mob[2]); $('mob-hp').textContent = format(mob[5]); $('mob-def').textContent = format(mob[6]); attribute('mob-weak',mob[7]); attribute('mob-strong',mob[8]);
 }
 function getCalculationContext(context) { return context; }
-function contextFor(version) { return {hasStrengthResult:false,isCurrent:()=>version === calculationVersion,getDigimonData:async()=>effectiveDigimonData(),getMobData:async()=>mobData}; }
+function contextFor(version) { return {hasStrengthResult:false,isCurrent:()=>version === calculationVersion,getDigimonData:async()=>effectiveDigimonData(),getMobData:async()=>mobData,isRebirth:()=>!!currentDigimon()?.rebirth}; }
 function clearResults(message) {
   $('needstr').textContent = '—'; $('result-caption').textContent = message; $('result-caption').hidden = false; $('probability-bar').style.width = '0%';
   for (const id of ['str-result','result-coefficient','normal-damage','critical-damage']) $(id).textContent = '—';
