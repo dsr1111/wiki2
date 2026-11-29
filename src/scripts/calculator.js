@@ -408,6 +408,8 @@ async function calculateProbability(value) {
 
     // Clamp and format
     let finalProbability = Math.max(0, Math.min(100, totalKillProbability * 100)); // Convert to percent
+    // 반올림하면 99.997% 도 100.00% 로 보이므로 버림. 100% 는 확실히 잡힐 때만 (계산 오차 1e-10 이내)
+    finalProbability = totalKillProbability >= 1 - 1e-10 ? 100 : Math.min(99.99, Math.floor(finalProbability * 100) / 100);
     document.getElementById("needstr").textContent = finalProbability.toFixed(2) + "%";
 
   } catch (error) {
