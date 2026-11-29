@@ -460,7 +460,6 @@ function populateSkills() {
   $('힘-cell').textContent = format(d.stats.STR);
   // 힘 값에 붙는 설명(계산식)이 있으면 '힘 값' 아래 줄에 작게 표시하고, 앞 글자를 '기본 힘' → '힘' 으로
   $('힘-cell').previousSibling.textContent = t('기본 힘 ', 'Base STR ');
-  if (d.rebirth) { const note = document.createElement('small'); note.textContent = t('(전생 +20%는 최종 힘에 따로 더함)', '(+20% Reincarnation added to final STR)'); note.style.cssText = 'display:block;font-weight:normal;white-space:nowrap'; $('힘-cell').append(note); }
   portrait('character-image-cell', $('character-select').value);
   options('skill-select', (d.skills || []).map((skill, i) => [`skill${i+1}`, `${i+1}. ${tr(skill.name)}`]));
   populateSkillLevels('1레벨'); populateElements();
@@ -503,6 +502,7 @@ async function refresh() {
   const version = ++calculationVersion;
   const manual = $('manual-mode').checked;
   $('normal-inputs').hidden = manual; $('manual-inputs').hidden = !manual;
+  $('str-note').style.display = !manual && currentDigimon()?.rebirth ? 'block' : 'none'; // 최종 힘 아래 '전생 +20% 포함'
   $('manual-inputs').querySelectorAll('input,select').forEach(input => input.disabled = !manual);
   const skill = currentSkill(), mob = currentMob();
   const selectedElement = manual ? $('manual-skill-element').value : $('skill-element').value;
