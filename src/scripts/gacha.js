@@ -327,7 +327,7 @@ function executeMultipleGacha(count) {
 onReady(async function () {
     // JSON 데이터 로드
     try {
-        const [response] = await Promise.all([fetch('https://media.dsrwiki.com/data/csv/gacha.json'), loadNames()]);
+        const [response] = await Promise.all([fetch('https://media.dsrwiki.com/data/csv/gacha.json', { cache: 'no-cache' }), loadNames()]);
         gachaData = await response.json();
         // 로컬 미리보기(개발 서버에서만): R2 에 올리기 전 local/gacha.json 이 있으면 그걸로 봄. 빌드에서는 이 블록이 통째로 빠짐
         if (import.meta.env.DEV) {
