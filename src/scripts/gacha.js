@@ -329,6 +329,11 @@ onReady(async function () {
     try {
         const [response] = await Promise.all([fetch('https://media.dsrwiki.com/data/csv/gacha.json'), loadNames()]);
         gachaData = await response.json();
+        // 로컬 미리보기(개발 서버에서만): R2 에 올리기 전 local/gacha.json 이 있으면 그걸로 봄. 빌드에서는 이 블록이 통째로 빠짐
+        if (import.meta.env.DEV) {
+            const local = await fetch('/__local/gacha.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+            if (local) gachaData = local;
+        }
 
         // 상자 선택 드롭다운 채우기
         const boxSelect = document.getElementById('box-select');

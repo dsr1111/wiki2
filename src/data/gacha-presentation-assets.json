@@ -4839,5 +4839,723 @@
         "icon": "items/63.png"
       }
     ]
+  },
+  "gunggeukche-special-2": {
+    "items": [
+      {
+        "itemName": "부서진 워그레이몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10107.png"
+      },
+      {
+        "itemName": "부서진 메탈가루몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10122.png"
+      },
+      {
+        "itemName": "부서진 페닉스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10102.png"
+      },
+      {
+        "itemName": "부서진 헤라클레스캅테리몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10108.png"
+      },
+      {
+        "itemName": "부서진 로제몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10121.png"
+      },
+      {
+        "itemName": "부서진 바이킹몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10123.png"
+      },
+      {
+        "itemName": "부서진 세라피몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10131.png"
+      },
+      {
+        "itemName": "부서진 오파니몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10137.png"
+      },
+      {
+        "itemName": "부서진 스컬맘몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10134.png"
+      },
+      {
+        "itemName": "부서진 베놈묘티스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10136.png"
+      },
+      {
+        "itemName": "부서진 메탈에테몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10138.png"
+      },
+      {
+        "itemName": "부서진 홀리드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10140.png"
+      },
+      {
+        "itemName": "부서진 샤벨레오몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10142.png"
+      },
+      {
+        "itemName": "부서진 피노키몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10143.png"
+      },
+      {
+        "itemName": "부서진 디아블로몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10152.png"
+      },
+      {
+        "itemName": "부서진 파라사이몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10153.png"
+      },
+      {
+        "itemName": "부서진 타이거베스파몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10154.png"
+      },
+      {
+        "itemName": "부서진 쿠즈하몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10179.png"
+      },
+      {
+        "itemName": "부서진 샤크라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10180.png"
+      },
+      {
+        "itemName": "부서진 파워드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10151.png"
+      },
+      {
+        "itemName": "부서진 프레시오몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10182.png"
+      },
+      {
+        "itemName": "부서진 이바몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10157.png"
+      },
+      {
+        "itemName": "부서진 세인트가르고몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10191.png"
+      },
+      {
+        "itemName": "부서진 타이타몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10192.png"
+      },
+      {
+        "itemName": "부서진 반쵸레오몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10193.png"
+      },
+      {
+        "itemName": "부서진 피에몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10198.png"
+      },
+      {
+        "itemName": "부서진 네오반데몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10201.png"
+      },
+      {
+        "itemName": "부서진 마린엔젤몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10208.png"
+      },
+      {
+        "itemName": "부서진 넵튠몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10209.png"
+      },
+      {
+        "itemName": "부서진 데스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10210.png"
+      },
+      {
+        "itemName": "부서진 갓드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10215.png"
+      },
+      {
+        "itemName": "부서진 베르제브몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10216.png"
+      },
+      {
+        "itemName": "부서진 베르제브몬(C) 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10217.png"
+      },
+      {
+        "itemName": "부서진 듀크몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10141.png"
+      },
+      {
+        "itemName": "부서진 메기드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10220.png"
+      },
+      {
+        "itemName": "부서진 메탈시드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10149.png"
+      },
+      {
+        "itemName": "부서진 크로스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10226.png"
+      },
+      {
+        "itemName": "부서진 마스테몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10227.png"
+      },
+      {
+        "itemName": "부서진 밀레니엄몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10228.png"
+      },
+      {
+        "itemName": "부서진 리리스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10236.png"
+      },
+      {
+        "itemName": "부서진 오파니몬:폴다운모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10237.png"
+      },
+      {
+        "itemName": "부서진 블랙세라피몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10241.png"
+      },
+      {
+        "itemName": "부서진 파라오몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10244.png"
+      },
+      {
+        "itemName": "부서진 듀나스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10245.png"
+      },
+      {
+        "itemName": "부서진 두프트몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10246.png"
+      },
+      {
+        "itemName": "부서진 로드나이트몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10247.png"
+      },
+      {
+        "itemName": "부서진 알포스브이드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10249.png"
+      },
+      {
+        "itemName": "부서진 슬래쉬엔젤몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10251.png"
+      },
+      {
+        "itemName": "부서진 황제드라몬:드래곤모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10239.png"
+      },
+      {
+        "itemName": "부서진 황제드라몬:파이터모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10240.png"
+      },
+      {
+        "itemName": "부서진 쿠즈하몬:무녀모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10255.png"
+      },
+      {
+        "itemName": "부서진 던데블몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10256.png"
+      },
+      {
+        "itemName": "부서진 푸쿠몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10257.png"
+      },
+      {
+        "itemName": "부서진 반쵸콩알몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10258.png"
+      },
+      {
+        "itemName": "부서진 아포카리몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10259.png"
+      },
+      {
+        "itemName": "부서진 블래스트몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10260.png"
+      },
+      {
+        "itemName": "부서진 클라비스엔젤몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10262.png"
+      },
+      {
+        "itemName": "부서진 그랜쿠가몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10268.png"
+      },
+      {
+        "itemName": "부서진 마르스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10269.png"
+      },
+      {
+        "itemName": "부서진 레이브몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10267.png"
+      },
+      {
+        "itemName": "부서진 발두르몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10270.png"
+      },
+      {
+        "itemName": "부서진 오메가몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10275.png"
+      },
+      {
+        "itemName": "부서진 가르프몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10276.png"
+      },
+      {
+        "itemName": "부서진 듀크몬:크림슨모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10281.png"
+      },
+      {
+        "itemName": "부서진 황제드라몬:팔라딘 모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10282.png"
+      },
+      {
+        "itemName": "부서진 발키리몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10284.png"
+      },
+      {
+        "itemName": "부서진 블랙워그레이몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10285.png"
+      },
+      {
+        "itemName": "부서진 황금무사몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10286.png"
+      },
+      {
+        "itemName": "부서진 샤인그레이몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10288.png"
+      },
+      {
+        "itemName": "부서진 할매몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10293.png"
+      },
+      {
+        "itemName": "부서진 베르제브몬:블래스트모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10294.png"
+      },
+      {
+        "itemName": "부서진 고크몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10295.png"
+      },
+      {
+        "itemName": "부서진 그랑디스쿠가몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10299.png"
+      },
+      {
+        "itemName": "부서진 블리츠그레이몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10300.png"
+      },
+      {
+        "itemName": "부서진 크레스가루몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10301.png"
+      },
+      {
+        "itemName": "부서진 오메가몬Alter-S 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10303.png"
+      },
+      {
+        "itemName": "부서진 문밀레니엄몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10307.png"
+      },
+      {
+        "itemName": "부서진 지드밀레니엄몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10308.png"
+      },
+      {
+        "itemName": "부서진 아마게몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10309.png"
+      },
+      {
+        "itemName": "부서진 로제몬:버스트모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10312.png"
+      },
+      {
+        "itemName": "부서진 베리얼묘티스몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10316.png"
+      },
+      {
+        "itemName": "부서진 샤인그레이몬:루인모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10317.png"
+      },
+      {
+        "itemName": "부서진 마왕몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10318.png"
+      },
+      {
+        "itemName": "부서진 샤인그레이몬:버스트모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10319.png"
+      },
+      {
+        "itemName": "부서진 오메가몬:머시풀모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10321.png"
+      },
+      {
+        "itemName": "부서진 레이브몬:버스트모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10323.png"
+      },
+      {
+        "itemName": "부서진 반쵸레오몬:버스트모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10324.png"
+      },
+      {
+        "itemName": "부서진 가이오몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10325.png"
+      },
+      {
+        "itemName": "부서진 크레니엄몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10326.png"
+      },
+      {
+        "itemName": "부서진 케루비몬(선) 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10327.png"
+      },
+      {
+        "itemName": "부서진 케루비몬(악) 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10328.png"
+      },
+      {
+        "itemName": "부서진 청룡몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10329.png"
+      },
+      {
+        "itemName": "부서진 주작몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10331.png"
+      },
+      {
+        "itemName": "부서진 아구몬-용기의유대- 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10333.png"
+      },
+      {
+        "itemName": "부서진 백호몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10336.png"
+      },
+      {
+        "itemName": "부서진 파피몬-우정의유대- 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10341.png"
+      },
+      {
+        "itemName": "부서진 슬레이프몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10342.png"
+      },
+      {
+        "itemName": "부서진 저스티몬:액셀암 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10343.png"
+      },
+      {
+        "itemName": "부서진 현무몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10347.png"
+      },
+      {
+        "itemName": "부서진 황룡몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10349.png"
+      },
+      {
+        "itemName": "부서진 저스티몬:블리츠암 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10350.png"
+      },
+      {
+        "itemName": "부서진 리바이어몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10351.png"
+      },
+      {
+        "itemName": "부서진 엑자몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10355.png"
+      },
+      {
+        "itemName": "부서진 브레이크드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10356.png"
+      },
+      {
+        "itemName": "부서진 벨페몬:슬립모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10360.png"
+      },
+      {
+        "itemName": "부서진 킹고래몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10362.png"
+      },
+      {
+        "itemName": "부서진 저스티몬:크리티컬암 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10363.png"
+      },
+      {
+        "itemName": "부서진 벨페몬:레이지모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10365.png"
+      },
+      {
+        "itemName": "부서진 미라쥬가오가몬:버스트모드 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10367.png"
+      },
+      {
+        "itemName": "부서진 미라쥬가오가몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10368.png"
+      },
+      {
+        "itemName": "부서진 블룸로드몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10370.png"
+      },
+      {
+        "itemName": "부서진 그리포몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10371.png"
+      },
+      {
+        "itemName": "부서진 파워드라몬改 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10372.png"
+      },
+      {
+        "itemName": "부서진 하이파워드라몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10373.png"
+      },
+      {
+        "itemName": "부서진 황제드라몬:드래곤모드(감염) 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10374.png"
+      },
+      {
+        "itemName": "부서진 황제드라몬:파이터모드(감염) 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10377.png"
+      },
+      {
+        "itemName": "부서진 알파몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10378.png"
+      },
+      {
+        "itemName": "부서진 알파몬:왕룡검 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10379.png"
+      },
+      {
+        "itemName": "부서진 딜비트몬 디지코어 (거래불가)",
+        "itemCount": 50,
+        "presentationGrade": 5,
+        "icon": "items/10381.png"
+      }
+    ]
   }
 }
