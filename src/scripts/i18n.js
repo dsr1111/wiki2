@@ -63,7 +63,7 @@ const TERMS = {
   한기: 'Chill', 부식: 'Corrosion', 화상: 'Burn', 중독: 'Poison', 감전: 'Shock',
   봉인: 'Seal', 빙결: 'Freeze', 석화: 'Petrify', 격리: 'Isolation', 스턴: 'Stun', 중압: 'Pressure',
   마비: 'Paralysis', 침잠: 'Submergence', 진공: 'Vacuum', 공황: 'Panic',
-  연소: 'Combustion', 매료: 'Charm', 혼란: 'Confusion', 금속화: 'Metallization', 꼭두각시: 'Marionette', 감염: 'Infected',
+  연소: 'Combustion', 매료: 'Charm', 혼란: 'Confusion', 금속화: 'Metallization', 꼭두각시: 'Marionette', 감염: 'Infected', '감염(잠식)': 'Infected (Corrupted)',
   '잔류 에너지': 'Residual Energy', '영원한 잠': 'Eternal Sleep', '스나이퍼 미사일': 'Sniper Missile',
   '빛의 잔영': 'Afterimage of Light', '안개 장벽': 'Fog Barrier', 만개: 'Full Bloom', 회복: 'Recovery',
   '방어력 감소': 'Defense Power Decrease', '방어력 증가': 'Defense Increase', '공격력 증가': 'Attack Power Increase',

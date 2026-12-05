@@ -143,7 +143,7 @@ export function init(signal, onReady) {
   const dotEffects = new Set(Object.values(attributeEffects.dot));
   // 스킬 종류 "도트" / "CC" 판단용 — 속성과 상관없는 특수 효과까지 포함 (공백 뺀 이름)
   const allDotEffects = new Set([...dotEffects, "잔류에너지"]);
-  const allCcEffects = new Set([...ccEffects, "매료", "혼란", "금속화", "꼭두각시", "영원한잠", "스나이퍼미사일", "감염"]);
+  const allCcEffects = new Set([...ccEffects, "매료", "혼란", "금속화", "꼭두각시", "영원한잠", "스나이퍼미사일", "감염", "감염(잠식)"]);
 
   function getEffectForAttribute(effectName, attribute) {
     if (ccEffects.has(effectName)) {
@@ -314,7 +314,8 @@ export function init(signal, onReady) {
     "영원한 잠": "* 영원한 잠<br>공격 시 18% 확률로 발생됩니다.<br>일정 턴 동안 행동 불가해집니다.<br>물 속성 피격 시 해제됩니다.",
     "만개": "* 만개<br>2턴 동안 매 턴 HP를 261 회복합니다.",
     "스나이퍼 미사일": "* 스나이퍼 미사일<br>공격 시 14% 확률로 발생됩니다.<br>일정 턴 동안 행동 불가.<br>불 속성에 취약해집니다.<br>물리 속성 피격 시 해제됩니다.",
-    감염: "* 감염<br>공격 시 30% 확률로 발생합니다.<br>턴마다 지속 피해를 입힙니다.<br>일정 턴 동안 명령이 불가해집니다.<br>피아식별 없이 행동하게 됩니다."
+    감염: "* 감염<br>공격 시 30% 확률로 발생합니다.<br>턴마다 지속 피해를 입힙니다.<br>일정 턴 동안 명령이 불가해집니다.<br>피아식별 없이 행동하게 됩니다.",
+    "감염(잠식)": "* 감염(잠식)<br>공격 시 21% 확률로 발생됩니다.<br>일정 턴 동안 행동 불가해지며, 턴마다 지속 피해를 입힙니다.<br>어둠속성에 취약해집니다.<br>물리속성 피격 시 해제됩니다."
   };
 
   const DESC_EN = [
