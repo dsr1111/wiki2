@@ -3,7 +3,7 @@
 // (여러 파일은 기존처럼 같은 범위를 쓰도록 실행 순서대로 이어 붙임)
 // onReady: 기존 DOMContentLoaded / load 자리 — 원래처럼 나머지 코드가 다 실행된 뒤에 돔
 // signal: 페이지를 떠날 때 abort 됨 — document/window 이벤트나 타이머 정리에 사용
-// 가챠 연출용 아이템 등급·아이콘 (게임 파일에서 뽑은 고정 데이터. 보상 이름·개수로 찾음, 줄 순서와 무관)
+// 가챠 연출용 아이템 등급 (보상 이름·개수로 찾음, 줄 순서와 무관). 새로 넣는 상자는 gacha.json 의 presentationGrade 를 씀
 import presentationAssets from '../data/gacha-presentation-assets.json';
 import { t, tr, isEn, loadNames } from './i18n.js';
 const isEnLang = isEn();
@@ -14,6 +14,13 @@ export function init(signal, onReady) {
 let gachaData = null;
 let currentBox = null;
 let gachaItems = [];
+
+// 아이템·상자 이미지 주소. localImages: 개발 서버에서만 쓰는, 아직 안 올린 이미지 목록
+let localImages = null;
+function itemImageUrl(file) {
+    if (import.meta.env.DEV && localImages?.[file]) return '/__local/' + localImages[file];
+    return 'https://media.dsrwiki.com/dsrwiki/item/' + encodeURIComponent(file);
+}
 
 // 로그 통계 데이터
 let logStats = {
@@ -136,8 +143,7 @@ function selectBox(boxId) {
     boxOpenContainer.style.pointerEvents = 'auto';
 
     // 상자 이미지 설정
-    const encodedBoxName = encodeURIComponent(box.name + '.webp');
-    const imageUrl = `https://media.dsrwiki.com/dsrwiki/item/${encodedBoxName}`;
+    const imageUrl = itemImageUrl(box.name.replace(/:/g, '_').replace(/%/g, '^') + '.webp');
     const boxImage = document.getElementById('box-image');
     const boxImagePlaceholder = document.getElementById('box-image-placeholder');
 
@@ -190,7 +196,7 @@ function executeSingleGacha(outputTarget = null) {
     const gradeClass = getGradeColorClass(selectedItem.grade);
     const tradeInfo = extractTradeInfo(selectedItem.name);
 
-    // 게임 Item_Box.Draw_Server_MSG를 옮긴 값으로만 하이라이트 판단
+    // serverNotice 값으로만 하이라이트 판단
     // 필드가 없는 이전 데이터는 확률로 추정하지 않고 하이라이트하지 않음
     const isRare = selectedItem.serverNotice === true;
 
@@ -333,15 +339,32 @@ onReady(async function () {
         if (import.meta.env.DEV) {
             const local = await fetch('/__local/gacha.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
             if (local) gachaData = local;
+            localImages = await fetch('/__local/gacha_icons.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
         }
 
-        // 상자 선택 드롭다운 채우기
+        // 상자 선택 드롭다운 채우기 (group 이 있으면 분류별로 묶음)
         const boxSelect = document.getElementById('box-select');
+        const GROUP_EN = { '디지몬·진화·특별 상자': 'Digimon · Evolution · Special', '코스튬·라이딩 상자': 'Costume · Riding', '럭키 박스·기념 상자': 'Lucky · Anniversary' };
+        const groups = {};
+        const groupOf = (name) => {
+            if (!name) return boxSelect;
+            if (!groups[name]) {
+                groups[name] = document.createElement('optgroup');
+                groups[name].label = t(name, GROUP_EN[name] ?? name);
+                boxSelect.appendChild(groups[name]);
+            }
+            return groups[name];
+        };
+        // 분류 순서는 그대로 두고, 이름은 가나다순 (띄어쓰기는 무시, 숫자는 크기순)
+        const groupOrder = [...new Set(gachaData.boxes.map((box) => box.group))];
+        const sortKey = (box) => tr(box.name).replace(/\s/g, '');
+        gachaData.boxes.sort((a, b) => groupOrder.indexOf(a.group) - groupOrder.indexOf(b.group)
+            || sortKey(a).localeCompare(sortKey(b), isEnLang ? 'en' : 'ko', { numeric: true }));
         gachaData.boxes.forEach(box => {
             const option = document.createElement('option');
             option.value = box.id;
             option.textContent = tr(box.name);
-            boxSelect.appendChild(option);
+            groupOf(box.group).appendChild(option);
         });
 
         // 첫 번째 상자 자동 선택
@@ -453,11 +476,11 @@ onReady(async function () {
       <div class="presentation-topbar"><button type="button" id="result-close" aria-label="${t('결과 화면 닫기', 'Close results')}">${t('닫기 ×', 'Close ×')}</button></div>
       <div class="result-stage"><div class="hero-rays" aria-hidden="true"></div><button type="button" class="hero-item" id="result-hero"></button></div>
       <h2 class="result-heading" id="result-title"></h2>
-      <div class="result-grid-wrap"><div class="result-grid" id="result-grid" aria-label="공지 우선, Box_Grade 높은 순으로 표시한 획득 보상"></div></div>
+      <div class="result-grid-wrap"><div class="result-grid" id="result-grid" aria-label="공지 우선, 등급 높은 순으로 표시한 획득 보상"></div></div>
       <div class="result-detail" id="result-detail" aria-live="polite"><strong></strong></div>
       <div class="result-actions"><button type="button" class="secondary" id="result-again">${t('다시 개봉', 'Open Again')}</button><button type="button" id="result-receive">${t('확인', 'OK')}</button></div>
     </section>
-    <section class="result-video" aria-label="게임 원본 개봉 영상">
+    <section class="result-video" aria-label="개봉 영상">
       <video id="result-movie" playsinline preload="none"></video>
       <div class="video-controls"><button type="button" id="result-skip">${t('건너뛰기', 'Skip')}</button></div>
     </section>`;
@@ -484,7 +507,7 @@ onReady(async function () {
     videoTimer = revealTimer = null;
   }
   function remoteIcon(name) {
-    return "https://media.dsrwiki.com/dsrwiki/item/" + encodeURIComponent(cleanName(name).replace(/:/g,"_").replace(/%/g,"^")) + ".webp";
+    return itemImageUrl(cleanName(name).replace(/:/g,"_").replace(/%/g,"^") + ".webp");
   }
   function icon(entry, big = false) {
     const tile = document.createElement("span");
@@ -657,7 +680,7 @@ onReady(async function () {
       const assets = presentationAssets[box.id];
       // Sort a presentation-only copy; preserve draw results, logs and probabilities.
       const ranked = results.map((item, drawIndex) => ({
-        item, drawIndex, ...(assets?.items.find(asset => asset.itemName === item.name && asset.itemCount === item.count) || {})
+        item, drawIndex, presentationGrade: item.presentationGrade, ...(assets?.items.find(asset => asset.itemName === item.name && asset.itemCount === item.count) || {})
       })).sort((a, b) => Number(b.item.serverNotice === true)-Number(a.item.serverNotice === true)
         || boxGrade(b)-boxGrade(a) || a.drawIndex-b.drawIndex);
       const stacks = new Map();
