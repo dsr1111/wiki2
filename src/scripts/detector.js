@@ -835,7 +835,8 @@ function showDigimonMechanicInfo(detector, digimon) {
         } else {
             imageName = name.trim();
         }
-        const finalImageName = imageName.includes('균열 데이터 상자') ? '균열 데이터 상자' : imageName;
+        // 지역 균열 상자는 아이콘이 모두 같고, 불완전한 균열 데이터 상자만 다름
+        const finalImageName = imageName.includes('균열 데이터 상자') && !imageName.startsWith('불완전한') ? '균열 데이터 상자' : imageName;
         const imagePath = `https://media.dsrwiki.com/dsrwiki/item/${finalImageName}.webp`;
         const details = detectorInfo.itemDetails?.[name.trim()];
         const quantityText = details ? ` × ${details.count}` : '';
@@ -856,7 +857,7 @@ function showDigimonMechanicInfo(detector, digimon) {
         const tooltipContent = Object.entries(itemsList)
             .map(([itemName, itemData]) => {
                 const cleanName = itemName.replace(/\s*x\s*\d+$/, '').replace(/\s*x\s*\d+/g, '').trim();
-                const imagePath = `https://media.dsrwiki.com/dsrwiki/item/${cleanName}.webp`;
+                const imagePath = `https://media.dsrwiki.com/dsrwiki/item/${cleanName.replace(/%/g, '^')}.webp`;
                 const tradeStatusText = itemData.tradeStatus === '거래가능' ? t('(거래가능)', '(Tradable)') : t('(거래불가)', '(Untradable)');
                 const tradeStatusColor = itemData.tradeStatus === '거래가능' ? 'text-green' : 'text-red';
                 return `
